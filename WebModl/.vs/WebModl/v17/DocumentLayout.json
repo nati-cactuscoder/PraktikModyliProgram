@@ -1,0 +1,388 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\dto\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\dto\\schedulebydatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\dto\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\dto\\lessondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\dto\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\dto\\lessonpartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\middlewares\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\.env||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\.env||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\studentgroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\schedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\weekday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\lessontime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\lessontime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\building.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|c:\\\u0443\u0447\u0435\u0431\u0430\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u043F\u0440\u043E\u0435\u043A\u0442\\webmodl\\webmodl\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA5D8962-2F9B-469F-8704-64BE126AAE58}|WebModl\\WebModl.csproj|solutionrelative:webmodl\\models\\lessongrouppart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "WebModl\\Controllers\\TestController.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\TestController.cs",
+              "RelativeToolTip": "WebModl\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:27:15.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScheduleController.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\ScheduleController.cs",
+              "RelativeDocumentMoniker": "WebModl\\Controllers\\ScheduleController.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\ScheduleController.cs",
+              "RelativeToolTip": "WebModl\\Controllers\\ScheduleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:57:37.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Program.cs",
+              "RelativeDocumentMoniker": "WebModl\\Program.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Program.cs",
+              "RelativeToolTip": "WebModl\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:32:26.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IScheduleService.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Services\\IScheduleService.cs",
+              "RelativeDocumentMoniker": "WebModl\\Services\\IScheduleService.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Services\\IScheduleService.cs",
+              "RelativeToolTip": "WebModl\\Services\\IScheduleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:09:30.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ScheduleService.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Services\\ScheduleService.cs",
+              "RelativeDocumentMoniker": "WebModl\\Services\\ScheduleService.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Services\\ScheduleService.cs",
+              "RelativeToolTip": "WebModl\\Services\\ScheduleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:16:27.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ScheduleByDateDto.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\ScheduleByDateDto.cs",
+              "RelativeDocumentMoniker": "WebModl\\DTO\\ScheduleByDateDto.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\ScheduleByDateDto.cs",
+              "RelativeToolTip": "WebModl\\DTO\\ScheduleByDateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:12:38.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LessonDto.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\LessonDto.cs",
+              "RelativeDocumentMoniker": "WebModl\\DTO\\LessonDto.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\LessonDto.cs",
+              "RelativeToolTip": "WebModl\\DTO\\LessonDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:13:39.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LessonPartDto.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\LessonPartDto.cs",
+              "RelativeDocumentMoniker": "WebModl\\DTO\\LessonPartDto.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\DTO\\LessonPartDto.cs",
+              "RelativeToolTip": "WebModl\\DTO\\LessonPartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:14:30.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "WebModl\\Middlewares\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Middlewares\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "WebModl\\Middlewares\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T13:08:32.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebModl\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebModl\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T12:29:29.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": ".env",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\.env",
+              "RelativeDocumentMoniker": "WebModl\\.env",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\.env",
+              "RelativeToolTip": "WebModl\\.env",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-29T12:13:51.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Weekday.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Weekday.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Weekday.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Weekday.cs",
+              "RelativeToolTip": "WebModl\\Models\\Weekday.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:55:22.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Teacher.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Teacher.cs",
+              "RelativeToolTip": "WebModl\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:54:55.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebModl\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebModl\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T11:43:50.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentGroup.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\StudentGroup.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\StudentGroup.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\StudentGroup.cs",
+              "RelativeToolTip": "WebModl\\Models\\StudentGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:54:00.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Subject.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Subject.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Subject.cs",
+              "RelativeToolTip": "WebModl\\Models\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:54:23.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Schedule.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Schedule.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Schedule.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Schedule.cs",
+              "RelativeToolTip": "WebModl\\Models\\Schedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:51:11.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Specialty.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Specialty.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Specialty.cs",
+              "RelativeToolTip": "WebModl\\Models\\Specialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:52:04.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LessonTime.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\LessonTime.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\LessonTime.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\LessonTime.cs",
+              "RelativeToolTip": "WebModl\\Models\\LessonTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:50:30.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Classroom.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Classroom.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Classroom.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Classroom.cs",
+              "RelativeToolTip": "WebModl\\Models\\Classroom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:49:43.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Building.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Building.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\Building.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\Building.cs",
+              "RelativeToolTip": "WebModl\\Models\\Building.cs",
+              "ViewState": "AgIAAAEAAACcmZmZmVkqwBIAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:49:22.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LessonGroupPart.cs",
+              "DocumentMoniker": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\LessonGroupPart.cs",
+              "RelativeDocumentMoniker": "WebModl\\Models\\LessonGroupPart.cs",
+              "ToolTip": "C:\\\u0423\u0447\u0435\u0431\u0430\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u041F\u0440\u043E\u0435\u043A\u0442\\WebModl\\WebModl\\Models\\LessonGroupPart.cs",
+              "RelativeToolTip": "WebModl\\Models\\LessonGroupPart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T09:50:07.019Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
